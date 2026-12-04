@@ -15,6 +15,9 @@ function tonelli_shanks(n, p)
     if n < 0 || n >= p
         return tonelli_shanks(mod(n, p), p)
     end
+    if n == 0
+        return 0, 0
+    end
     if legendre_symbol(n, p) != 1
         return nothing
     end
